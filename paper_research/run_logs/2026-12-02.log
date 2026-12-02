@@ -1,0 +1,16 @@
+[2026-12-02T00:01:09Z] 🔬 Daily Research Pipeline Starting...
+[2026-12-02T00:01:09Z] 📅 Date: 2026-12-02
+[2026-12-02T00:01:09Z] 📁 Repository: /home/ubuntu/research
+[2026-12-02T00:01:09Z] 📚 Collecting arXiv papers...
+[2026-12-02T00:01:09Z] ⚠️ arXiv fetch failed for cs.CL: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.CL&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending; body=<!doctype html><meta charset="utf-8"><meta name=viewport content="width=device-width, initial-scale=1"><title>403</title
+[2026-12-02T00:01:13Z] ⚠️ arXiv fetch failed for cs.AI: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending; body=<!doctype html><meta charset="utf-8"><meta name=viewport content="width=device-width, initial-scale=1"><title>403</title
+[2026-12-02T00:01:18Z] ⚠️ arXiv fetch failed for cs.LG: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending; body=<!doctype html><meta charset="utf-8"><meta name=viewport content="width=device-width, initial-scale=1"><title>403</title
+[2026-12-02T00:01:22Z] ⚠️ arXiv fetch failed for stat.ML: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending; body=<!doctype html><meta charset="utf-8"><meta name=viewport content="width=device-width, initial-scale=1"><title>403</title
+[2026-12-02T00:01:27Z] ⚠️ arXiv fetch failed for cs.CR: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.CR&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending; body=<!doctype html><meta charset="utf-8"><meta name=viewport content="width=device-width, initial-scale=1"><title>403</title
+[2026-12-02T00:01:27Z] ⚠️ Using cached arXiv fallback from 2026-12-01.md (10 papers); live arXiv API unavailable
+[2026-12-02T00:01:27Z] ✅ Generated: arxiv_paper/2026-12-02.md (10 papers)
+[2026-12-02T00:01:27Z] 🇰🇷 Collecting Korean papers...
+[2026-12-02T00:01:27Z] ✅ Generated: kr_paper/2026-12-02.md (3 candidates)
+[2026-12-02T00:01:27Z] 📊 Generating research report...
+[2026-12-02T00:01:27Z] ✅ Generated: research_reports/2026-12-02.md
+[2026-12-02T00:01:27Z] 🚀 Committing to GitHub...
