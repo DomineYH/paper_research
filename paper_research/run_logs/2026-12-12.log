@@ -1,0 +1,17 @@
+[2026-12-12T00:01:00Z] 🔬 Daily Research Pipeline Starting...
+[2026-12-12T00:01:00Z] 📅 Date: 2026-12-12
+[2026-12-12T00:01:00Z] 📁 Repository: /home/ubuntu/research
+[2026-12-12T00:01:00Z] 📚 Collecting arXiv papers...
+[2026-12-12T00:01:00Z] ⚠️ arXiv fetch limited for cs.CL (HTTP 429); retrying in 5s
+[2026-12-12T00:01:06Z] ⚠️ arXiv fetch failed for cs.CL: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.CL&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending; body=Rate exceeded.
+[2026-12-12T00:01:10Z]   - cs.AI: fetched 8 papers
+[2026-12-12T00:01:14Z]   - cs.LG: fetched 8 papers
+[2026-12-12T00:01:18Z] ⚠️ arXiv fetch limited for stat.ML (HTTP 429); retrying in 5s
+[2026-12-12T00:01:24Z] ⚠️ arXiv fetch failed for stat.ML: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&start=0&max_results=8&sortBy=submittedDate&sortOrder=descending; body=Rate exceeded.
+[2026-12-12T00:01:36Z]   - cs.CR: fetched 8 papers
+[2026-12-12T00:01:36Z] ✅ Generated: arxiv_paper/2026-12-12.md (10 papers)
+[2026-12-12T00:01:36Z] 🇰🇷 Collecting Korean papers...
+[2026-12-12T00:01:36Z] ✅ Generated: kr_paper/2026-12-12.md (3 candidates)
+[2026-12-12T00:01:36Z] 📊 Generating research report...
+[2026-12-12T00:01:36Z] ✅ Generated: research_reports/2026-12-12.md
+[2026-12-12T00:01:36Z] 🚀 Committing to GitHub...
