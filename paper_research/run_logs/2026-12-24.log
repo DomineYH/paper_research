@@ -1,0 +1,16 @@
+[2026-12-24T00:02:22Z] 🔬 Daily Research Pipeline Starting...
+[2026-12-24T00:02:22Z] 📅 Date: 2026-12-24
+[2026-12-24T00:02:22Z] 📁 Repository: /home/ubuntu/research
+[2026-12-24T00:02:22Z] 📚 Collecting arXiv papers...
+[2026-12-24T00:02:22Z]   - cs.CL: fetched 8 papers
+[2026-12-24T00:02:27Z]   - cs.AI: fetched 8 papers
+[2026-12-24T00:02:45Z]   - cs.LG: fetched 8 papers
+[2026-12-24T00:02:50Z] ⚠️ arXiv fetch limited for stat.ML (HTTP 429); retrying in 5s
+[2026-12-24T00:03:08Z]   - stat.ML: fetched 8 papers
+[2026-12-24T00:03:12Z]   - cs.CR: fetched 8 papers
+[2026-12-24T00:03:12Z] ✅ Generated: arxiv_paper/2026-12-24.md (10 papers)
+[2026-12-24T00:03:12Z] 🇰🇷 Collecting Korean papers...
+[2026-12-24T00:03:12Z] ✅ Generated: kr_paper/2026-12-24.md (3 candidates)
+[2026-12-24T00:03:12Z] 📊 Generating research report...
+[2026-12-24T00:03:12Z] ✅ Generated: research_reports/2026-12-24.md
+[2026-12-24T00:03:12Z] 🚀 Committing to GitHub...
